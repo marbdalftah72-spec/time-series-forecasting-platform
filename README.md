@@ -123,3 +123,12 @@ python -m unittest discover -s tests -v
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+## 📸 Project Snapshot
+
+![Time Series Forecasting project cover](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header&text=Time%20Series%20Forecasting&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Time Series Forecasting repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=time-series-forecasting-platform&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
